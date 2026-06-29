@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: baozi-store
+server:
+ port: 8080
